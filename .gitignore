@@ -4,15 +4,15 @@ __pycache__/
 *.pyd
 
 # Ignore environment variables file
-.env
 
 # Ignore data directory (uploads, links, etc.)
 data/
 
 # Ignore editor/IDE files
-.vscode/
 .idea/
 
 # Ignore OS generated files
 .DS_Store
 Thumbs.db 
+config.bat
+node_modules

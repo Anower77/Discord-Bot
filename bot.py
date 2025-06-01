@@ -5,6 +5,8 @@ import asyncio
 from config import DISCOED_TOKEN as TOKEN
 from commands import file_commands, link_commands, help_command
 
+import utils.transport
+import utils.session
 print(f"Bot Token Loaded: {TOKEN}")
 
 intents = discord.Intents.default()
